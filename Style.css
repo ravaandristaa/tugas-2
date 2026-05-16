@@ -1,0 +1,26 @@
+body {
+  margin: Arial,sans-serif;
+}
+header {
+  background-color: red;
+  color: green;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: canter;
+}
+header h1{
+  font-size: 20px;
+  margin: 0;
+}
+nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  
+}
+nav ul li a:{
+  
+}
